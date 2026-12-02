@@ -1,0 +1,11 @@
+*.exe
+*.test
+*.out
+*.prof
+go.work
+go.work.sum
+/vendor/
+/site
+.env
+.vscode/
+.idea/
