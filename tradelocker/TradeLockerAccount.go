@@ -5,6 +5,18 @@
 //
 // Money, prices and quantities are decimal text ("1.10001"). Quantities are units, not lots. Empty text means
 // "not available", never zero.
+//
+// # Try a local example
+//
+// Run the examples for [Dec] and [Text] without opening a connection.
+// See the [decimal guide] in 16 languages for the difference between
+// accepted replies and valid request strings.
+//
+// This service currently supports demo accounts only. Check [terminal costs]
+// before connecting. Disconnect the terminal explicitly when finished.
+//
+// [decimal guide]: https://github.com/MetaRPC/MetaRPC/tree/main/go-decimals
+// [terminal costs]: https://mrpc.pro/tools/terminal-cost?lang=en&utm_source=pkg_go_dev&utm_medium=referral&utm_campaign=go_examples&utm_content=tradelocker
 package tradelocker
 
 import (
